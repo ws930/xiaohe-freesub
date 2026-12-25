@@ -6,21 +6,35 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.231.132
+  server: www.hltv.org
   port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
+  type: vless
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /u7HtaBd
+    headers:
+      Host: shazam.wbciran.com
+- name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vmess
-  server: 104.18.19.2
+  server: 188.114.96.3
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -34,23 +48,23 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vless
-  server: 173.245.49.24
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 104.18.94.238
+  server: 104.17.129.181
+  port: 8443
+  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk.safebridge.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uk.safebridge.ir
+- name: 🌐 其他地区 (Other) 05 - xiaohe
+  type: vless
+  server: 104.19.149.171
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -62,23 +76,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 05 - xiaohe
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: time.is
+  server: cloudflare.182682.xyz
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
